@@ -1,5 +1,5 @@
 :root {
-    --primary-color: #2c7fb8;
+    --primary-color: #2874a8;
     --primary-dark: #1f5f8b;
     --secondary-color: #2c3e50;
     --accent-color: #e74c3c;
@@ -76,6 +76,12 @@ a {
 a:hover {
     color: var(--primary-dark);
     text-decoration: underline;
+}
+
+/* Links inside running text are underlined, so they don't rely on colour alone */
+p a:not([class]), li a:not([class]), .copyright a {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
 }
 
 /* ===== LAYOUT ===== */
@@ -217,6 +223,7 @@ a:hover {
     margin-bottom: 0.6rem;
 }
 
+.audience-card h3,
 .audience-card h4 {
     font-size: 1.15rem;
     color: var(--primary-dark);
@@ -267,6 +274,7 @@ a:hover {
     font-family: 'Montserrat', sans-serif;
 }
 
+.step h3,
 .step h4 {
     text-align: center;
     color: var(--primary-dark);
