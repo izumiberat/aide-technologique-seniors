@@ -23,6 +23,20 @@
     <link rel="stylesheet" href="../site.css">
 </head>
 <body>
+    <div class="topbar" id="topbar">
+        <a class="topbar-brand" href="./">Izumi · Tech help in Pau</a>
+        <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu-panel"><span class="menu-bars" aria-hidden="true"></span>Menu</button>
+        <nav class="menu-panel" id="menu-panel" aria-label="Site menu" hidden>
+            <a href="#services">My services</a>
+            <a href="#tarifs">Prices</a>
+            <a href="#forfaits">Support plans</a>
+            <a href="#guides">Free guides</a>
+            <a href="#livre">Free book</a>
+            <a href="#apropos">About me</a>
+            <a href="#contact">Contact</a>
+            <a href="where-to-start.html">Where to start?</a>
+        </nav>
+    </div>
     <div class="container">
         <!-- ===== HEADER ===== -->
         <header class="header">
@@ -113,7 +127,7 @@
         </div>
 
         <!-- ===== SERVICES ===== -->
-        <h2>My services</h2>
+        <h2 id="services">My services</h2>
         <div class="services">
             <div class="service-card">
                 <h3>🔧 Setup &amp; configuration</h3>
@@ -221,7 +235,7 @@
 
         <!-- ===== PRICING ===== -->
         <div class="pricing-section">
-            <h2>Support plans</h2>
+            <h2 id="forfaits">Support plans</h2>
             <p>For regular support, these plans give the best value.</p>
             
             <div class="pricing-cards">
@@ -284,7 +298,7 @@
         </div>
 
         <!-- ===== ABOUT ===== -->
-        <h2>About me</h2>
+        <h2 id="apropos">About me</h2>
         <p><strong>🛰️ → ❤️ An engineer who turned to helping people with technology</strong></p>
         <p>With an engineering background in the space industry and a real love of connecting generations, I bring together technical skills and kind, patient teaching. Always with:</p>
         <ul>
@@ -320,7 +334,7 @@
 
         <!-- ===== EBOOK ===== -->
         <section class="ebook-section">
-            <h2>Free book: helping your parents master technology</h2>
+            <h2 id="livre">Free book: helping your parents master technology</h2>
             <div class="ebook-container">
                 <img src="../guides/couverture-guide.jpg" alt="Cover of the book “Aider ses parents à maîtriser la technologie”" class="ebook-cover" width="400" height="600" loading="lazy">
                 <div class="ebook-content">

@@ -53,3 +53,27 @@
       });
   });
 })();
+
+// Menu (home pages): opens from the top bar; the bar hides when scrolling down and comes back when scrolling up.
+(function () {
+  var bar = document.getElementById('topbar'), btn = document.getElementById('menu-btn'), panel = document.getElementById('menu-panel');
+  if (!bar || !btn || !panel) return;
+  function set(open) { panel.hidden = !open; btn.setAttribute('aria-expanded', String(open)); if (open) bar.classList.remove('is-hidden'); }
+  btn.addEventListener('click', function () { var o = panel.hidden; set(o); if (o) panel.querySelector('a').focus(); });
+  panel.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { set(false); btn.focus(); } });
+  document.addEventListener('click', function (e) { if (!panel.hidden && !bar.contains(e.target)) set(false); });
+  var lastY = window.scrollY, ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) return; ticking = true;
+    window.requestAnimationFrame(function () {
+      var y = window.scrollY, dy = y - lastY;
+      if (!panel.hidden || y < 80) bar.classList.remove('is-hidden');
+      else if (dy > 6) bar.classList.add('is-hidden');
+      else if (dy < -6) bar.classList.remove('is-hidden');
+      if (Math.abs(dy) > 6 || y < 80) lastY = y;
+      ticking = false;
+    });
+  }, { passive: true });
+  bar.addEventListener('focusin', function () { bar.classList.remove('is-hidden'); });
+})();

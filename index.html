@@ -23,6 +23,20 @@
     <link rel="stylesheet" href="site.css">
 </head>
 <body>
+    <div class="topbar" id="topbar">
+        <a class="topbar-brand" href="./">Izumi · Aide numérique à Pau</a>
+        <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu-panel"><span class="menu-bars" aria-hidden="true"></span>Menu</button>
+        <nav class="menu-panel" id="menu-panel" aria-label="Menu du site" hidden>
+            <a href="#services">Mes services</a>
+            <a href="#tarifs">Tarifs</a>
+            <a href="#forfaits">Forfaits</a>
+            <a href="#guides">Guides gratuits</a>
+            <a href="#livre">Livre offert</a>
+            <a href="#apropos">Qui suis-je ?</a>
+            <a href="#contact">Contact</a>
+            <a href="par-ou-commencer.html">Par où commencer ?</a>
+        </nav>
+    </div>
     <div class="container">
         <!-- ===== HEADER ===== -->
         <header class="header">
@@ -113,7 +127,7 @@
         </div>
 
         <!-- ===== SERVICES ===== -->
-        <h2>Mes services</h2>
+        <h2 id="services">Mes services</h2>
         <div class="services">
             <div class="service-card">
                 <h3>🔧 Installation & Configuration</h3>
@@ -221,7 +235,7 @@
 
         <!-- ===== PRICING ===== -->
         <div class="pricing-section">
-            <h2>Forfaits d'accompagnement</h2>
+            <h2 id="forfaits">Forfaits d'accompagnement</h2>
             <p>Pour un soutien régulier, ces formules offrent le meilleur rapport qualité-prix.</p>
             
             <div class="pricing-cards">
@@ -284,7 +298,7 @@
         </div>
 
         <!-- ===== ABOUT ===== -->
-        <h2>Mon expertise</h2>
+        <h2 id="apropos">Mon expertise</h2>
         <p><strong>🛰️ → ❤️ Ingénieur reconverti dans l'accompagnement technologique humain</strong></p>
         <p>Fort d'une formation d'ingénieur dans le secteur spatial et d'une passion pour les relations intergénérationnelles, mon accompagnement allie compétences techniques et pédagogie bienveillante. Avec toujours :</p>
         <ul>
@@ -320,7 +334,7 @@
 
         <!-- ===== EBOOK ===== -->
         <section class="ebook-section">
-            <h2>Guide offert : aider ses parents à maîtriser la technologie</h2>
+            <h2 id="livre">Guide offert : aider ses parents à maîtriser la technologie</h2>
             <div class="ebook-container">
                 <img src="guides/couverture-guide.jpg" alt="Couverture du guide « Aider ses parents à maîtriser la technologie »" class="ebook-cover" width="400" height="600" loading="lazy">
                 <div class="ebook-content">
