@@ -47,22 +47,15 @@
   .js #choix.hidden { display: none; }
   footer { max-width: 760px; margin: 0 auto 2rem; color: var(--muted); font-size: 0.95rem; text-align: center; }
   @media print { body { background: #fff; padding: 0; } main { box-shadow: none; margin: 0; } .back, .tools, .offer .call-btn, #choix, #niveau, #arnaque-q { display: none !important; } }
-  .lang-switch { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem; margin: 0 0 0.5rem; font-family: "Montserrat", "Segoe UI", system-ui, sans-serif; font-size: 1rem; }
-  .lang-switch a { padding: 0.4rem 0.7rem; border-radius: 50px; text-decoration: none; font-weight: 600; }
-  .lang-switch a:hover, .lang-switch a:focus-visible { background: var(--note); }
-  .lang-switch a[aria-current="page"] { background: var(--primary); color: #fff; }
-  .lang-note { font-size: 1rem; color: var(--muted); font-style: italic; }
+  .lang-switch { margin: 0 0 0.6rem; font-size: 0.95rem; color: var(--muted); }
+  .lang-switch a { color: var(--muted); padding: 0.5rem 0.3rem; display: inline-block; }
+  .lang-switch a:hover, .lang-switch a:focus-visible { color: var(--primary); }
   @media print { .lang-switch { display: none; } } /*ls*/
 </style>
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <main>
-  <nav class="lang-switch" aria-label="Langue / Language / 言語">
-    <a href="../par-ou-commencer.html" hreflang="fr" lang="fr">Français</a>
-    <a href="where-to-start.html" hreflang="en" lang="en" aria-current="page">English</a>
-    <a href="../ja/where-to-start.html" hreflang="ja" lang="ja">日本語</a>
-  </nav>
   <a class="back" href="./#guides">← Back to the home page</a>
   <h1>Where to start?</h1>
   <p class="intro">Choose what brings you here, for yourself or for someone close to you. You'll find the first useful steps straight away, explained simply, and where to find out more if needed.</p>
@@ -297,6 +290,7 @@
   </section>
 </main>
 <footer>
+  <nav class="lang-switch" aria-label="Langue / Language / 言語"><a href="../par-ou-commencer.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/where-to-start.html" hreflang="ja" lang="ja">日本語</a></nav>
   <p>© 2026 Izumi Bérat · <a href="./">Tech help at home, Pau</a> · <a href="./#guides">All my guides</a> · <a href="../mentions-legales.html" hreflang="fr">Legal notice (in French)</a></p>
 </footer>
 <script>

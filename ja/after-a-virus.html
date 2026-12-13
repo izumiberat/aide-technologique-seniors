@@ -42,11 +42,9 @@
   footer { max-width: 760px; margin: 0 auto 2rem; color: var(--muted); font-size: 0.95rem; text-align: center; }
   @media (max-width: 560px) { dl > div { grid-template-columns: 1fr; } }
   @media print { body { background: #fff; padding: 0; } main { box-shadow: none; margin: 0; } .back, .offer .call-btn { display: none; } }
-  .lang-switch { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem; margin: 0 0 0.5rem; font-family: "Montserrat", "Segoe UI", system-ui, sans-serif; font-size: 1rem; }
-  .lang-switch a { padding: 0.4rem 0.7rem; border-radius: 50px; text-decoration: none; font-weight: 600; }
-  .lang-switch a:hover, .lang-switch a:focus-visible { background: var(--note); }
-  .lang-switch a[aria-current="page"] { background: var(--primary); color: #fff; }
-  .lang-note { font-size: 1rem; color: var(--muted); font-style: italic; }
+  .lang-switch { margin: 0 0 0.6rem; font-size: 0.95rem; color: var(--muted); }
+  .lang-switch a { color: var(--muted); padding: 0.5rem 0.3rem; display: inline-block; }
+  .lang-switch a:hover, .lang-switch a:focus-visible { color: var(--primary); }
   @media print { .lang-switch { display: none; } } /*ls*/
   :lang(ja) body { font-family: "Open Sans", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; line-height: 1.85; }
   :lang(ja) h1, :lang(ja) h2, :lang(ja) h3, :lang(ja) .question { font-family: "Montserrat", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; line-height: 1.45; word-break: auto-phrase; text-wrap: balance; }
@@ -54,11 +52,6 @@
 </head>
 <body>
 <main>
-  <nav class="lang-switch" aria-label="Langue / Language / 言語">
-    <a href="../apres-un-virus.html" hreflang="fr" lang="fr">Français</a>
-    <a href="../en/after-a-virus.html" hreflang="en" lang="en">English</a>
-    <a href="after-a-virus.html" hreflang="ja" lang="ja" aria-current="page">日本語</a>
-  </nav>
   <a class="back" href="./#guides">← ホームページに戻る</a>
   <h1>ウイルスのあとに確認すること</h1>
   <p class="updated">Windows 11 向け · 2026年11月21日更新</p>
@@ -158,6 +151,7 @@
 </main>
 <a class="to-toc" href="#sommaire">↑ 目次</a>
 <footer>
+  <nav class="lang-switch" aria-label="Langue / Language / 言語"><a href="../apres-un-virus.html" hreflang="fr" lang="fr">Français</a> · <a href="../en/after-a-virus.html" hreflang="en" lang="en">English</a></nav>
   <p>© 2026 山口 泉 (Izumi Bérat) · <a href="./">ポーの出張パソコンサポート</a> · <a href="./#guides">ガイド一覧</a> · <a href="where-to-start.html">どこから始める？</a> · <a href="../mentions-legales.html" hreflang="fr">法的情報（フランス語）</a></p>
   <p>このガイドは、個人での利用に限り自由に印刷・共有できます。</p>
 </footer>
