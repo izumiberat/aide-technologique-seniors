@@ -23,6 +23,20 @@
     <link rel="stylesheet" href="../site.css">
 </head>
 <body>
+    <div class="topbar" id="topbar">
+        <a class="topbar-brand" href="./">Izumi・ポーのITサポート</a>
+        <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu-panel"><span class="menu-bars" aria-hidden="true"></span>メニュー</button>
+        <nav class="menu-panel" id="menu-panel" aria-label="サイトのメニュー" hidden>
+            <a href="#services">サービス内容</a>
+            <a href="#tarifs">料金</a>
+            <a href="#forfaits">サポートプラン</a>
+            <a href="#guides">無料ガイド</a>
+            <a href="#livre">無料の本</a>
+            <a href="#apropos">わたしについて</a>
+            <a href="#contact">お問い合わせ</a>
+            <a href="where-to-start.html">どこから始める？</a>
+        </nav>
+    </div>
     <div class="container">
         <!-- ===== HEADER ===== -->
         <header class="header">
@@ -113,7 +127,7 @@
         </div>
 
         <!-- ===== SERVICES ===== -->
-        <h2>サービス内容</h2>
+        <h2 id="services">サービス内容</h2>
         <div class="services">
             <div class="service-card">
                 <h3>🔧 設定・インストール</h3>
@@ -221,7 +235,7 @@
 
         <!-- ===== PRICING ===== -->
         <div class="pricing-section">
-            <h2>サポートプラン</h2>
+            <h2 id="forfaits">サポートプラン</h2>
             <p>定期的なサポートには、こちらのプランがお得です。</p>
             
             <div class="pricing-cards">
@@ -284,7 +298,7 @@
         </div>
 
         <!-- ===== ABOUT ===== -->
-        <h2>わたしについて</h2>
+        <h2 id="apropos">わたしについて</h2>
         <p><strong>🛰️ → ❤️ エンジニアから、人に寄りそうITサポートへ</strong></p>
         <p>宇宙産業でエンジニアとして働いた経験と、世代をこえた交流への思いをいかし、技術とやさしい教え方の両方を大切にしています。いつも心がけていること：</p>
         <ul>
@@ -320,7 +334,7 @@
 
         <!-- ===== EBOOK ===== -->
         <section class="ebook-section">
-            <h2>無料の本：親がテクノロジーを使いこなせるように</h2>
+            <h2 id="livre">無料の本：親がテクノロジーを使いこなせるように</h2>
             <div class="ebook-container">
                 <img src="../guides/couverture-guide.jpg" alt="本「Aider ses parents à maîtriser la technologie」の表紙" class="ebook-cover" width="400" height="600" loading="lazy">
                 <div class="ebook-content">
