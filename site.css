@@ -898,6 +898,26 @@ img { max-width: 100%; }
 :lang(ja) .pricing-card.featured::after { content: "おすすめ"; }
 :lang(ja) h1, :lang(ja) h2, :lang(ja) h3, :lang(ja) .tagline, :lang(ja) .hero-name, :lang(ja) .hero-sub { word-break: auto-phrase; text-wrap: balance; }
 
+/* ===== CALL STRIP, HOME ===== */
+.call-strip { text-align: center; background: #eef7fd; border-radius: var(--border-radius); padding: 1.5rem; margin: 2rem 0 3rem; }
+.call-strip p { margin: 0 0 1rem; font-weight: 600; }
+.highlight h2 { border-bottom: 0; padding-bottom: 0; margin-bottom: 0.75rem; }
+.steps { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin-top: 2.75rem; }
+.cta .contact-main { background: #fff; color: var(--primary-dark) !important; font-size: 1.3rem; }
+.cta .contact-main:hover { background: #eef7fd; color: var(--primary-dark) !important; }
+#tarifs .example-category:first-of-type { margin-top: 2rem; }
+.pricing-card.featured::after { position: static; order: -1; transform: none; text-align: center; padding: 0.35rem; font-size: 0.95rem; }
+.guides-more { margin-top: 1.5rem; }
+.header-page { padding-bottom: 0; }
+.footer-other { margin: 1.5rem 0 0; font-size: 1rem; }
+@media (max-width: 768px) {
+    .steps { grid-template-columns: 1fr; gap: 2rem; }
+    .call-strip { padding: 1.25rem 0.75rem; }
+    .call-strip .call-btn { font-size: 1.2rem; padding: 0.85rem 0.9rem; white-space: nowrap; }
+    .hero-photo { width: 96px; height: 96px; }
+    .cta .contact-main { padding-left: 0.75rem; padding-right: 0.75rem; font-size: 1.2rem; white-space: nowrap; }
+}
+
 /* ===== TOP BAR AND MENU (home pages) ===== */
 .topbar {
     position: sticky; top: 0; z-index: 950;
