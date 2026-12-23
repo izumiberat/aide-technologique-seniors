@@ -77,3 +77,10 @@
   }, { passive: true });
   bar.addEventListener('focusin', function () { bar.classList.remove('is-hidden'); });
 })();
+
+// Old home page links (#livre, #coup-de-coeur, #jouer-ensemble): these sections now live on the resources page.
+(function () {
+  if (!document.getElementById('services') || !/^#(livre|coup-de-coeur|jouer-ensemble)$/.test(location.hash)) return;
+  var page = document.documentElement.lang === 'fr' ? 'ressources.html' : 'resources.html';
+  location.replace(page + location.hash);
+})();
